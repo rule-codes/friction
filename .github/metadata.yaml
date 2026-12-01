@@ -1,0 +1,9 @@
+description: "Friction for Swift: the coefficient of friction, a pure number, as a kind of quantity."
+topics:
+  - primitives
+  - quantity
+  - physics
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: atoms
