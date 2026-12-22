@@ -4,6 +4,13 @@ Use this package when a value is friction: the coefficient of friction.
 
 Class: atom.
 
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/friction", branch: "main")`
+- `.product(name: "Friction", package: "friction")`
+
 ## Products
 
 - `Friction` (library)
