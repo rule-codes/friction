@@ -1,4 +1,4 @@
-@frozen public enum Friction {}
+public enum Friction {}
 
 extension Friction: Quantity.Kind {
     public static var dimension: Quantity.Dimension { Quantity.Dimension() }
